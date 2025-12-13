@@ -1,0 +1,14 @@
+.explore-page {
+  padding-top: 6rem;
+  padding-bottom: 4rem;
+}
+
+.explore-page .page-header {
+  margin-bottom: 3rem;
+}
+
+@media (max-width: 768px) {
+  .explore-page {
+    padding-top: 5rem;
+  }
+}

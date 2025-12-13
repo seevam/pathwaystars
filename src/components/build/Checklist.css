@@ -1,0 +1,141 @@
+.checklist-card {
+  margin-bottom: 3rem;
+}
+
+.checklist-card h3 {
+  color: var(--primary-blue);
+  margin-bottom: 0.5rem;
+}
+
+.checklist-subtitle {
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 2rem;
+}
+
+.progress-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: rgba(79, 195, 247, 0.1);
+  border-radius: 15px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.progress-percentage {
+  font-weight: bold;
+  color: var(--primary-blue);
+  font-size: 1.1rem;
+}
+
+.progress-bar-track {
+  width: 100%;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4fc3f7, #9c27b0);
+  border-radius: 10px;
+}
+
+.items-count {
+  margin: 0;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+}
+
+.checklist-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.checklist-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  margin: 0.75rem 0;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.checklist-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(79, 195, 247, 0.3);
+}
+
+.checklist-item.checked {
+  background: rgba(76, 175, 80, 0.1);
+  border-color: rgba(76, 175, 80, 0.5);
+}
+
+.checklist-item.checked .item-text {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.checkbox {
+  width: 28px;
+  height: 28px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.checklist-item.checked .checkbox {
+  background: linear-gradient(45deg, #4caf50, #8bc34a);
+  border-color: #4caf50;
+}
+
+.checkbox span {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.item-text {
+  flex: 1;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.completion-message {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: rgba(76, 175, 80, 0.2);
+  border: 2px solid #4caf50;
+  border-radius: 15px;
+  text-align: center;
+  color: #4caf50;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .checklist-item {
+    padding: 0.75rem;
+  }
+
+  .item-text {
+    font-size: 0.95rem;
+  }
+}

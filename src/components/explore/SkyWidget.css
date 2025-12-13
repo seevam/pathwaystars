@@ -1,0 +1,181 @@
+.sky-widget-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.sky-widget {
+  padding: 2rem !important;
+}
+
+.sky-widget h3 {
+  color: var(--primary-blue);
+  margin: 0 0 1.5rem 0;
+  font-size: 1.5rem;
+}
+
+.sky-widget h4 {
+  color: var(--primary-blue);
+  margin: 1rem 0 0.75rem 0;
+  font-size: 1.1rem;
+}
+
+.current-date {
+  text-align: center;
+  padding: 1rem;
+  background: rgba(79, 195, 247, 0.1);
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.moon-phase-display {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, rgba(79, 195, 247, 0.1), rgba(156, 39, 176, 0.1));
+  border-radius: 15px;
+  margin-bottom: 1.5rem;
+}
+
+.moon-emoji {
+  font-size: 4rem;
+}
+
+.moon-phase-display h4 {
+  margin: 0;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.moon-phase-display p {
+  margin: 0.25rem 0 0 0;
+  font-size: 1.2rem;
+  color: var(--primary-blue);
+  font-weight: bold;
+}
+
+.visible-planets ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.visible-planets li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  margin: 0.75rem 0;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.visible-planets li.visible {
+  border-color: rgba(76, 175, 80, 0.5);
+  background: rgba(76, 175, 80, 0.1);
+}
+
+.visible-planets li.not-visible {
+  opacity: 0.5;
+}
+
+.planet-emoji {
+  font-size: 2rem;
+}
+
+.visible-planets li div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.visible-planets li strong {
+  color: white;
+}
+
+.best-time {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.visible-badge {
+  color: #4caf50;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.events-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.events-list li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  margin: 1rem 0;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  border-left: 3px solid var(--primary-blue);
+  transition: all 0.3s ease;
+}
+
+.events-list li:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateX(5px);
+}
+
+.event-icon {
+  font-size: 2rem;
+}
+
+.event-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.event-details strong {
+  color: white;
+  margin-bottom: 0.25rem;
+}
+
+.event-date {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.tips-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tips-list li {
+  padding: 1rem;
+  margin: 0.75rem 0;
+  background: rgba(79, 195, 247, 0.1);
+  border-radius: 10px;
+  border-left: 3px solid var(--primary-blue);
+  line-height: 1.6;
+}
+
+.tips-list strong {
+  color: var(--primary-blue);
+}
+
+@media (max-width: 768px) {
+  .sky-widget-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .moon-phase-display {
+    flex-direction: column;
+    text-align: center;
+  }
+}
