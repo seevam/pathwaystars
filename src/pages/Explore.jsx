@@ -1,32 +1,50 @@
 import React from 'react';
+import { motion } from 'framer-motion';
+import VirtualTour from '../components/explore/VirtualTour';
+import ConstellationFinder from '../components/explore/ConstellationFinder';
+import SkyWidget from '../components/explore/SkyWidget';
 import './Page.css';
+import './Explore.css';
 
 const Explore = () => {
   return (
-    <main className="page">
+    <main className="page explore-page">
       <div className="container">
-        <div className="page-header">
+        <motion.div
+          className="page-header"
+          initial={{ opacity: 0, y: -30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+        >
           <h1>🌌 Explore the Universe</h1>
           <p className="page-subtitle">
             Interactive space exploration and real-time sky guide
           </p>
-        </div>
+        </motion.div>
 
-        <div className="coming-soon">
-          <div className="coming-soon-icon">🛸</div>
-          <h2>Space Explorer Coming Soon!</h2>
-          <p>
-            Get ready for an immersive experience with virtual tours, constellation
-            finders, and tonight's sky predictions!
-          </p>
-          <ul className="feature-preview">
-            <li>🪐 Virtual solar system tour</li>
-            <li>⭐ Interactive constellation finder</li>
-            <li>🌙 Tonight's sky predictions</li>
-            <li>🎯 Space challenges</li>
-            <li>📅 Celestial events calendar</li>
-          </ul>
-        </div>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.2 }}
+        >
+          <VirtualTour />
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.4 }}
+        >
+          <ConstellationFinder />
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.6 }}
+        >
+          <SkyWidget />
+        </motion.div>
       </div>
     </main>
   );

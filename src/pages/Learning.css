@@ -1,0 +1,68 @@
+.learning-page {
+  padding-top: 6rem;
+}
+
+.path-description {
+  text-align: center;
+  margin: 2rem 0 3rem 0;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  border: 1px solid rgba(79, 195, 247, 0.2);
+}
+
+.path-description h2 {
+  margin: 0 0 1rem 0;
+  color: var(--primary-blue);
+  font-size: 2rem;
+}
+
+.path-description p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+}
+
+.topics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.achievements-section {
+  margin: 4rem 0 2rem 0;
+  padding-top: 3rem;
+  border-top: 2px solid rgba(79, 195, 247, 0.2);
+}
+
+.achievements-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--primary-blue);
+  font-size: 2rem;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .topics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .path-description h2 {
+    font-size: 1.5rem;
+  }
+
+  .path-description p {
+    font-size: 1rem;
+  }
+}

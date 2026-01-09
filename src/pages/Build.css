@@ -1,0 +1,108 @@
+.build-page {
+  padding-top: 6rem;
+  padding-bottom: 4rem;
+}
+
+.build-progress {
+  background: rgba(79, 195, 247, 0.1);
+  border: 2px solid rgba(79, 195, 247, 0.3);
+  border-radius: 20px;
+  padding: 2rem;
+  margin: 2rem 0 3rem 0;
+}
+
+.build-progress h3 {
+  color: var(--primary-blue);
+  margin: 0 0 1.5rem 0;
+}
+
+.progress-stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.progress-percent {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--primary-blue);
+}
+
+.build-progress-bar {
+  width: 100%;
+  height: 16px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.build-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4fc3f7, #9c27b0);
+  border-radius: 10px;
+}
+
+.steps-container {
+  margin: 3rem 0;
+}
+
+.steps-container h2 {
+  color: var(--primary-blue);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.step-actions {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem 0 2rem 0;
+}
+
+.completion-celebration {
+  text-align: center;
+  padding: 3rem;
+  background: linear-gradient(135deg, rgba(76, 175, 80, 0.2), rgba(139, 195, 74, 0.2));
+  border: 2px solid #4caf50;
+  border-radius: 20px;
+  margin: 3rem 0;
+}
+
+.completion-celebration h2 {
+  color: #4caf50;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.completion-celebration p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 768px) {
+  .build-page {
+    padding-top: 5rem;
+  }
+
+  .build-progress {
+    padding: 1.5rem;
+  }
+
+  .progress-stats {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .completion-celebration {
+    padding: 2rem 1.5rem;
+  }
+
+  .completion-celebration h2 {
+    font-size: 2rem;
+  }
+
+  .completion-celebration p {
+    font-size: 1rem;
+  }
+}

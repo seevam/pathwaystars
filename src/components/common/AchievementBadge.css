@@ -1,0 +1,98 @@
+.achievement-badge {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid transparent;
+  border-radius: 15px;
+  padding: 1rem;
+  display: flex;
+  gap: 1rem;
+  transition: all 0.3s ease;
+}
+
+.achievement-badge.unlocked {
+  border-color: var(--primary-blue);
+  background: linear-gradient(135deg, rgba(79, 195, 247, 0.1), rgba(156, 39, 176, 0.1));
+  cursor: pointer;
+}
+
+.achievement-badge.locked {
+  opacity: 0.5;
+  filter: grayscale(70%);
+}
+
+.achievement-icon {
+  font-size: 3rem;
+  min-width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.achievement-info {
+  flex: 1;
+}
+
+.achievement-title {
+  margin: 0 0 0.25rem 0;
+  color: white;
+  font-size: 1.1rem;
+}
+
+.achievement-description {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+}
+
+.achievement-points {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.25rem 0.75rem;
+  background: linear-gradient(45deg, #4fc3f7, #9c27b0);
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: white;
+}
+
+/* Size variations */
+.achievement-badge.small {
+  padding: 0.5rem;
+}
+
+.achievement-badge.small .achievement-icon {
+  font-size: 2rem;
+  min-width: 40px;
+}
+
+.achievement-badge.small .achievement-title {
+  font-size: 0.9rem;
+}
+
+.achievement-badge.small .achievement-description {
+  font-size: 0.8rem;
+}
+
+.achievement-badge.large {
+  padding: 1.5rem;
+}
+
+.achievement-badge.large .achievement-icon {
+  font-size: 4rem;
+  min-width: 80px;
+}
+
+.achievement-badge.large .achievement-title {
+  font-size: 1.3rem;
+}
+
+@media (max-width: 768px) {
+  .achievement-badge {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .achievement-icon {
+    margin-bottom: 0.5rem;
+  }
+}
